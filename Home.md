@@ -4,6 +4,7 @@ Dependencies:
 - Python3
 - PyQt5 (for Python3)
 - ar or dpkg
+- 32 bit libc, libstdc++, libgcc_s (for steamcmd)
 - Internet Connection
 
 Installation:
