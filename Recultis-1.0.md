@@ -1,5 +1,6 @@
 **Recultis 1.0 is initial release of the project.** <br>
 <br>
+This version of software is now longer supported users should update to latest stable version.<br>
 Supported digital game distribution platforms: <br>
 [Steam](http://store.steampowered.com) <br>
 <br>
@@ -9,3 +10,4 @@ Supported games: <br>
 [Doom 3 BFG](http://store.steampowered.com/app/208200/Doom_3_BFG_Edition/) on [RBDoom-3-BFG engine](https://github.com/RobertBeckebans/RBDOOM-3-BFG) <br>
 <br>
 Download:
+[Recultis-1.0.0.tar.gz](https://github.com/makson96/Recultis/archive/v1.0.0.tar.gz)
