@@ -9,7 +9,7 @@ Dependencies:
 
 What is more in order for games to run, Recultis makes some assumptions about system:
 - System is from 2014 or newer (Recultis 1.x)
-- System is from 2016 or newr (Recultis 2.x)
+- System is from 2016 or newer (Recultis 2.x)
 - System is 64 bit
 - Working OpenGL video drivers
 - X-Server
