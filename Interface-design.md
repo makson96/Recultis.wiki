@@ -1,0 +1,1 @@
+Interface design is presented in this picture:
