@@ -12,4 +12,4 @@ Aliens vs Predator on avp engine <br>
 X-COM: UFO Defense on OpenXcom engine <br>
 <br>
 Download: <br>
-[Recultis-1.1.0.tar.gz](https://github.com/makson96/Recultis/archive/v1.1.0.tar.gz)
+[Recultis-1.1.2.tar.gz](https://github.com/makson96/Recultis/archive/v1.1.2.tar.gz)
