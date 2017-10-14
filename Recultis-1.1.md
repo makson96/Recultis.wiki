@@ -1,6 +1,6 @@
-**Recultis 1.1 is current stable version.** <br>
+**Recultis 1.1 is old stable version.** <br>
 <br>
-This is current stable version of this software. It will now receive only bug fixes.<br>
+This version of software is now longer supported users should update to latest stable version.<br>
 Supported digital game distribution platforms: <br>
 Steam <br>
 <br>
