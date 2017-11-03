@@ -25,5 +25,5 @@ Manual:
 - Select the game.
 - Provide Steam Login and Password.
 - Click "Install" and wait for progress bar to hit 100%.
-- Click on the game icon in the system menu or on the desktop to start it.
+- Click "Play" to start the game.
 - Recultis can also check and update the game, so make sure to use it frequently if you car for cutting edge changes.
