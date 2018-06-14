@@ -1,3 +1,0 @@
-Recultis store fallowing assets:
-1. Game icons - stored in "game_name" directory, under the name: "game_engine_name.png". They are PNG formated pictures with sizes 128x128 pixels. After game installation, icons are copied to "~./local/share/icons/" directory.
-2. Game screenshot - stored in "assets/html" directory under the name: "game_engine_name.png". They are PNG formated pictures with sizes 500x300 pixels. They are used on Recultis webpage and in application on the right side with other game info.
